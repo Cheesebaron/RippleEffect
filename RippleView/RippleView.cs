@@ -163,6 +163,7 @@ namespace Cheesebaron.RippleEffect
 
             _paint.Color = _rippleColor;
 
+            _timer++;
             if (_rippleType == 1)
             {
                 if ((((float) _timer * _frameRate) / _duration) > 0.6f)
@@ -174,7 +175,6 @@ namespace Cheesebaron.RippleEffect
             else
                 _paint.Alpha = (int)(_paintAlpha - (_paintAlpha * (((float)_timer * _frameRate) / _duration)));
 
-			_timer++;
         }
 
         protected override void OnSizeChanged(int w, int h, int oldw, int oldh)
